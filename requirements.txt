@@ -208,7 +208,7 @@ scipy==1.9.3; python_version >= "3.8"
 screeninfo==0.6.7
 scs==3.2.0; python_version >= "3.7"
 seaborn==0.11.2; python_version >= "3.6"
-semver==2.13.0; python_version >= "3.7" and python_full_version < "3.0.0" or python_version >= "3.7" and python_full_version < "3.9.7" and python_full_version >= "3.4.0" or python_full_version > "3.9.7"
+semver==3.1.3; python_version >= "3.7" and python_full_version < "3.0.0" or python_version >= "3.7" and python_full_version < "3.9.7" and python_full_version >= "3.4.0" or python_full_version > "3.9.7"
 send2trash==1.8.0; python_version >= "3.7"
 sentiment-investor==2.1.0; python_version >= "3.8" and python_version < "4.0"
 setuptools-scm==6.4.2; python_version >= "3.8"
